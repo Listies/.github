@@ -1,5 +1,5 @@
 ## Hi there 👋
-Listies!
+Nerd Lists!
 <!--
 
 **Here are some ideas to get you started:**
